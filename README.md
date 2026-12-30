@@ -209,7 +209,7 @@ foton-handoff-proj/
 |   +-- docs-audit.md
 |   +-- e2e-scripts.md
 |   +-- performance-benchmarks.md
-+-- releases/                    (gitignored; e.g. v0.1.7/ with the six assets)
++-- releases/                    (gitignored; local drop point for built binaries)
 +-- resources/
 |   +-- standard streams.png
 +-- rust-src/
@@ -295,4 +295,4 @@ shipped binaries; local runs are a development convenience.
 
 Dependencies are locked (`chrono = "=0.4.45"`, `tauri-winres = "=0.3.7"` as a
 build dependency, pinned toolchain, checked-in `Cargo.lock`) for reproducible
-builds. Current source-truth version: v0.1.7.
+builds.
