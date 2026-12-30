@@ -23,7 +23,7 @@ The conditions a host, build and test environment must meet. Usage is in
 
 ## Build toolchain
 
-- Rust 1.98.0 with rustfmt and clippy, as pinned in
+- Rust stable with rustfmt and clippy, as set in
   `rust-src/rust-toolchain.toml` with the minimal profile.
 - Network access to crates.io on the first build. The only runtime dependency
   is `chrono =0.4.45`; the only build dependency is `tauri-winres =0.3.7`.

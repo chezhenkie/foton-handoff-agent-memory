@@ -149,7 +149,7 @@ Windows binaries carry a version resource: `build.rs` embeds `FileDescription`,
 `InternalName` and `Comments`, with `FileVersion` and `ProductVersion` taken
 from `Cargo.toml`.
 
-A local build is optional and needs only the toolchain pinned in
+A local build is optional and needs only the toolchain set in
 `rust-src/rust-toolchain.toml`:
 
 ```bash
@@ -294,5 +294,5 @@ then publishes a GitHub Release with `foton-handoff-linux`,
 shipped binaries; local runs are a development convenience.
 
 Dependencies are locked (`chrono = "=0.4.45"`, `tauri-winres = "=0.3.7"` as a
-build dependency, pinned toolchain, checked-in `Cargo.lock`) for reproducible
-builds.
+build dependency, checked-in `Cargo.lock`) and the toolchain channel is set in
+`rust-toolchain.toml`.

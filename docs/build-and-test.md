@@ -18,7 +18,7 @@ metadata in the file properties and `FileVersion` / `ProductVersion` derived fro
 Windows SDK for MSVC targets, mingw-w64 `windres` for GNU targets. Set `RC` to
 override.
 
-A local build is optional and needs only the toolchain pinned in
+A local build is optional and needs only the toolchain set in
 `rust-toolchain.toml`:
 
 ```text

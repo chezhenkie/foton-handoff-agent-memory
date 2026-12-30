@@ -26,7 +26,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: stable
           components: rustfmt, clippy
       - name: fmt
         run: cargo fmt --check
@@ -58,7 +58,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: stable
           components: rustfmt, clippy
       - name: fmt
         run: cargo fmt --check
@@ -124,7 +124,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: stable
       - name: add arm64 target
         run: rustup target add aarch64-pc-windows-msvc
       - name: resolve resource compiler
@@ -210,7 +210,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: stable
       - name: add musl target
         run: rustup target add x86_64-unknown-linux-musl
       - name: release build (static musl)
@@ -244,7 +244,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: stable
       - name: add musl target
         run: rustup target add aarch64-unknown-linux-musl
       - name: release build (static musl)
@@ -278,7 +278,7 @@ jobs:
       - name: install toolchain
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: stable
           components: rustfmt, clippy
       - name: fmt
         run: cargo fmt --check
