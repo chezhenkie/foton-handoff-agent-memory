@@ -154,9 +154,9 @@ tree unchanged, i.e. rejected input must not create partial state.
   stream merging, since merged `2>&1` output cannot be reliably inspected for
   emptiness under PS 5.1.
 - Group 12 feeds stdin through a real zero-byte file using
-  `Start-Process -RedirectStandardInput`, which delivers EOF deterministically
-  in every environment including headless nested consoles. On failure the
-  captured stderr text is included in the FAIL message.
+  `Start-Process -RedirectStandardInput`. The file redirect is deterministic
+  in every environment. On failure the captured stderr text is included in the
+  FAIL message.
 - Output comparisons join PS line arrays with `` `n `` before comparing, so
   trailing newline differences do not cause false failures.
 
